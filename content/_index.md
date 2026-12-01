@@ -49,4 +49,4 @@ bookToc: false
 - Misskey(管理人の中の人)
   - [@nakkaa@misskey.7ka.org](https://misskey.7ka.org/@nakkaa)
 - メール(緊急時または個人情報を含む場合)
-  - [お問合せフォーム](https://contact.7ka.org)へ
+  - [お問合せフォーム](https://support.anahibi.com)へ
