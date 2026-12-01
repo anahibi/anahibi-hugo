@@ -22,7 +22,7 @@ bookToc: false
 
 - ## その他
   - [障害情報(Mastodon)](https://ma.fono.jp/@anahibi)
-  - [サーバー稼働状況](https://status.7ka.org/)
+  - [サーバー稼働状況](https://status.anahibi.com/)
   - [運営ブログ(Ofuse)](https://ofuse.me/nakkaa)
 
 {{% /columns %}}
